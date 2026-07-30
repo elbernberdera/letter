@@ -237,21 +237,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 2000);
   });
 
-  /* --- No Button Click --- */
-  btnNo.addEventListener('click', () => {
-    stopDodging();
-
-    card.classList.add('reject-glow');
-
-    fadeSwap(() => {
-      eyebrow.textContent = 'Noted';
-      headline.textContent = 'Thanks for being honest with me.';
-      subtext.textContent = 'I appreciate you telling me straight. That matters more than a yes would have.';
-    });
-
-    actions.classList.add('hidden');
-    closing.textContent = '— no hard feelings, truly';
+  /* --- No Button Click (or Tap) --- */
+  btnNo.addEventListener('click', (e) => {
+    e.preventDefault();
+    dodge();
   });
+
+  btnNo.addEventListener('touchstart', (e) => {
+    e.preventDefault();
+    dodge();
+  }, { passive: false });
 
   /* --- Mouse Trail Sparkles (subtle) --- */
   let lastSparkle = 0;
