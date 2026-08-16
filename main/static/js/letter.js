@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --- Recipient Name --- */
   const RECIPIENT_NAME = "";
   if (RECIPIENT_NAME.trim()) {
-    headline.textContent = `Do you like me, ${RECIPIENT_NAME}?`;
+    headline.textContent = `Okay, I admitted it. Your turn - do you like me too, ${RECIPIENT_NAME}?`;
   }
 
   /* --- Floating Particles --- */
@@ -220,8 +220,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Swap text
     fadeSwap(() => {
       eyebrow.textContent = '💛 Confirmed';
-      headline.textContent = "Ayyeihhh Sana ALL";
-      subtext.textContent = 'Thank you for telling me — it means a lot.';
+      headline.textContent = "Ayyeihhh Kiat Lang";
+      subtext.textContent = 'Jokes aside, talking to you made me happy.';
     });
 
     actions.classList.add('hidden');
